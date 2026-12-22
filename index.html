@@ -2,7 +2,7 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Glowmetry AI ｜ わたしの美容日記</title>
+<link rel="icon" href="icon.png"><title>Glowmetry AI ｜ わたしの美容日記</title>
 <meta name="description" content="素肌、スキンケア、メイク、メイクの持ちを写真とグラフで振り返るAndroid向け美容記録アプリ。">
 <meta name="theme-color" content="#fffafa">
 <style>
@@ -12,7 +12,7 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
 header,footer,nav,.brand{display:flex;align-items:center;justify-content:space-between;gap:22px}
 header,footer{padding:25px 0;font-size:14px}
 .brand{font: bold 22px Georgia;gap:8px}
-.brand:before{content:'✧';background:#863d64;color:white;border-radius:50%;width:34px;text-align:center;line-height:34px}
+.brand:before{content:'';height:34px;background:url(icon.png) center/cover;color:white;border-radius:50%;width:34px;text-align:center;line-height:34px}
 .hero{display:grid;grid-template-columns:54% 46%;align-items:center;background:linear-gradient(125deg,#f9e3df,#f8effd);border-radius:36px;overflow:hidden}
 .intro{padding:10% 8%}
 img{width:100%;height:100%;max-height:610px;object-fit:cover;object-position:center 38%}
@@ -30,11 +30,11 @@ summary{cursor:pointer;font-weight:bold}
 footer{margin-top:50px;flex-wrap:wrap}
 @media(max-width:760px){header{flex-wrap:wrap;gap:10px}.hero,.grid{grid-template-columns:1fr}img{height:clamp(260px,80vw,410px)}.intro{padding:30px 7%}nav{gap:16px}section{padding-top:42px}article{padding:22px}h1{font-size:clamp(27px,7.6vw,40px)}}
 </style>
-<header id="top"><a class="brand" href="#top">Glowmetry AI</a><nav><a href="#modes">4つの記録</a><a href="#faq">よくある質問</a></nav></header>
+<header id="top"><a class="brand" href="#top">Glowmetry AI</a><nav><a href="#modes">4つの記録</a><a href="#faq">よくある質問</a><a href="privacy.html">規約・プライバシー</a></nav></header>
 <main>
 <div class="hero">
 <div class="intro">
-<small>ANDROID　 /　公開準備中</small>
+<small>DevYoGo　 /　ANDROID 公開準備中</small>
 <h1>毎日の写真で、<br>肌の変化が<br>見えてくる。</h1>
 <p>Glowmetry AI は、わたしの美容日記。<br>朝の素肌も、夕方のメイクも。使ったアイテムと一緒に、日々の変化を写真とグラフで振り返れます。</p>
 <a class="button" href="#modes">撮影のタイミングを見る　↓</a>
@@ -51,10 +51,11 @@ footer{margin-top:50px;flex-wrap:wrap}
 <article><small>04　/　外出から帰ったら</small><h3>メイク持続チェック</h3>朝の仕上がりを基準に、昼や夕方の写真と見比べて、時間による変化を振り返れます。</article>
 </div></section>
 <section id="faq"><div class="label">02　/　FAQ</div><h2>よくある質問</h2>
-<details open><summary>顔写真を保存せずに使えますか？</summary><p>はい。写真の保存をオフにしても、測定結果は端末内に記録できます。保存をオンにすると正面写真を1枚保存します。写真を後から見比べたいときにお使いください。</p></details>
+<details open><summary>顔写真を保存せずに使えますか？</summary><p>はい。写真の保存をオフにしても、測定結果は端末内に記録できます。保存をオンにすると正面写真を1枚保存します。5方向測定で側面保存も選んだ場合は、さらに4枚を保存します。写真を後から見比べたいときにお使いください。</p></details>
 <details><summary>昨日と比べるときの撮影のコツは？</summary><p>同じ場所と照明で、カメラとの距離や顔の向きをそろえてください。窓からの光や影が変わるだけでも、写真の色や明るさは変わります。</p></details>
 <details><summary>測定結果はどう読めばいいですか？</summary><p>ご自身の写真の写り方を比べるための目安です。病気の診断や治療、化粧品の効果や安全性の判定には使えません。</p></details>
 <details><summary>いつ、どの端末で使えますか？</summary><p>Android 10 以上を対象に開発中です。Google Play での公開日は未定です。</p></details>
 </section></main>
-<footer><b>Glowmetry AI　/　わたしの美容日記</b><a href="#top">ページ上部へ ↑</a></footer>
+<section id="contact"><h2>お問い合わせ</h2><p>DevYoGo への操作のご質問や不具合のご報告は、<a href="https://github.com/ungatos-rgb/glowmetry-ai-site/issues/new"><u>公開のサポート窓口（GitHub）</u></a>へ。投稿には GitHub アカウントが必要です。内容は誰でも読めます。氏名・メールアドレス・顔写真・測定記録・識別情報は投稿しないでください。専用メール窓口は準備中です。</p></section><footer><a href="privacy.html">プライバシーポリシー・利用規約</a><b>Glowmetry AI　/　わたしの美容日記</b><a href="#top">ページ上部へ ↑</a></footer>
 </html>
+
