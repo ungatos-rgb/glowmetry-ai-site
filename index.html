@@ -29,6 +29,13 @@ details{padding:18px 0;border-bottom:1px solid #e4d6dd}
 summary{cursor:pointer;font-weight:bold}
 footer{margin-top:50px;flex-wrap:wrap}
 @media(max-width:760px){header{flex-wrap:wrap;gap:10px}.hero,.grid{grid-template-columns:1fr}img{height:clamp(260px,80vw,410px)}.intro{padding:30px 7%}nav{gap:16px}section{padding-top:42px}article{padding:22px}h1{font-size:clamp(27px,7.6vw,40px)}}
+.play-card{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:clamp(20px,4vw,40px);border:1px solid #ead3dd;border-radius:24px;background:linear-gradient(115deg,#fff,#f9edf2)}
+.play-card img{width:80px;height:80px;border-radius:20px}
+.play-info{flex:1 1 260px}
+.play-info h2{font: bold 28px/1.3 Georgia,serif;margin:4px 0}
+.play-info p{font-size:15px;margin:0}
+.play-status{color:#753356;background:#f5dee8;border-radius:30px;padding:7px 18px;font-size:14px;font-weight:bold}
+@media(max-width:540px){.play-card{display:grid;grid-template-columns:54px 1fr;gap:14px}.play-card img{width:54px;height:54px;border-radius:14px}.play-info h2{font-size:22px}.play-info .label{letter-spacing:.04em}.play-status{grid-column:1/-1;text-align:center}}
 </style>
 <header id="top"><a class="brand" href="#top">Glowmetry AI</a><nav><a href="#modes">4つの記録</a><a href="#faq">よくある質問</a><a href="privacy.html">規約・プライバシー</a></nav></header>
 <main>
@@ -50,6 +57,20 @@ footer{margin-top:50px;flex-wrap:wrap}
 <article><small>03　/　メイクの前後</small><h3>メイクチェック</h3>メイク前の一枚と仕上がりを比較。頬の色やツヤが写真でどう見えるかを確認できます。</article>
 <article><small>04　/　外出から帰ったら</small><h3>メイク持続チェック</h3>朝の仕上がりを基準に、昼や夕方の写真と見比べて、時間による変化を振り返れます。</article>
 </div></section>
+<section id="google-play" aria-labelledby="play-title">
+  <!-- Optional 2:1 feature artwork goes above the card. -->
+  <div class="play-card">
+    <img src="icon.png" width="80" height="80" alt="" loading="lazy">
+    <div class="play-info">
+      <div class="label">DevYoGo　/　Google Play</div>
+      <h2 id="play-title" lang="en">Glowmetry AI</h2>
+      <p>写真とグラフで振り返る美容日記</p>
+      <p>Android 10 以上・日本向け</p>
+    </div>
+    <!-- Replace only after the public store listing is live. -->
+    <span class="play-status">Google Play で公開準備中</span>
+  </div>
+</section>
 <section id="faq"><div class="label">02　/　FAQ</div><h2>よくある質問</h2>
 <details open><summary>顔写真を保存せずに使えますか？</summary><p>はい。写真の保存をオフにしても、測定結果は端末内に記録できます。保存をオンにすると正面写真を1枚保存します。5方向測定で側面保存も選んだ場合は、さらに4枚を保存します。写真を後から見比べたいときにお使いください。</p></details>
 <details><summary>昨日と比べるときの撮影のコツは？</summary><p>同じ場所と照明で、カメラとの距離や顔の向きをそろえてください。窓からの光や影が変わるだけでも、写真の色や明るさは変わります。</p></details>
